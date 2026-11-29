@@ -1,0 +1,310 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white">
+
+    <!-- Header with Back Arrow, App Name, and Notification Icon -->
+    <LinearLayout
+        android:id="@+id/header"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="16dp"
+        android:gravity="center_vertical">
+
+        <!-- App Name -->
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="Mr.Fix"
+            android:textColor="#0571D7"
+            android:textSize="25sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+    <!-- Search Bar -->
+    <EditText
+        android:id="@+id/search_bar"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:hint="What service do you need?"
+        android:background="@drawable/searchbar"
+        android:paddingLeft="16dp"
+        android:layout_below="@id/header"
+        android:layout_margin="16dp"/>
+
+    <!-- Scrollable Content -->
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/service_scroll"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_below="@id/search_bar"
+        android:layout_above="@id/bottom_nav"
+        android:padding="16dp"
+        android:fillViewport="true">
+
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="85dp"
+            android:columnCount="2"
+            android:padding="8dp"
+            android:layout_gravity="center">
+
+            <!-- Sample Service Items -->
+            <LinearLayout
+                android:id="@+id/plumbing"
+                android:layout_width="160dp"
+                android:layout_height="120dp"
+                android:layout_margin="8dp"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:padding="10dp"/>
+
+            <LinearLayout
+                android:id="@+id/electrical"
+                android:layout_width="160dp"
+                android:layout_height="120dp"
+                android:layout_margin="8dp"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:padding="10dp"/>
+
+            <LinearLayout
+                android:id="@+id/mason"
+                android:layout_width="160dp"
+                android:layout_height="108dp"
+                android:layout_margin="8dp"
+                android:background="@drawable/mason"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:padding="10dp" />
+
+            <LinearLayout
+                android:id="@+id/beauty"
+                android:layout_width="160dp"
+                android:layout_height="111dp"
+                android:layout_margin="8dp"
+                android:background="@drawable/beauty"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:padding="10dp" />
+            <LinearLayout
+                android:id="@+id/electrical2"
+                android:layout_width="160dp"
+                android:layout_height="120dp"
+                android:layout_margin="8dp"
+                android:background="@drawable/electrical"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:padding="10dp"/>
+            <LinearLayout
+                android:id="@+id/paint"
+                android:layout_width="160dp"
+                android:layout_height="120dp"
+                android:layout_margin="8dp"
+                android:background="@drawable/paint"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:padding="10dp"/>
+            <LinearLayout
+                android:id="@+id/plumbin2"
+                android:layout_width="160dp"
+                android:layout_height="120dp"
+                android:layout_margin="8dp"
+                android:background="@drawable/plumbin"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:padding="10dp"/>
+            <LinearLayout
+                android:id="@+id/carpenter"
+                android:layout_width="160dp"
+                android:layout_height="118dp"
+                android:layout_margin="8dp"
+                android:background="@drawable/carpenter"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:padding="10dp"/>
+            <LinearLayout
+                android:id="@+id/cleaning"
+                android:layout_width="160dp"
+                android:layout_height="118dp"
+                android:layout_margin="8dp"
+                android:background="@drawable/cleaning"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:padding="10dp"/>
+
+
+            <LinearLayout
+                android:id="@+id/gardening"
+                android:layout_width="160dp"
+                android:layout_height="117dp"
+                android:layout_margin="8dp"
+                android:background="@drawable/gardening"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:padding="10dp"/>
+
+            <LinearLayout
+                android:id="@+id/motermechanic"
+                android:layout_width="160dp"
+                android:layout_height="117dp"
+                android:layout_margin="8dp"
+                android:background="@drawable/motermechanic"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:padding="10dp"/>
+
+            <LinearLayout
+                android:id="@+id/caring"
+                android:layout_width="160dp"
+                android:layout_height="117dp"
+                android:layout_margin="8dp"
+                android:background="@drawable/caring"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:padding="10dp"/>
+
+            <LinearLayout
+                android:id="@+id/roofing"
+                android:layout_width="160dp"
+                android:layout_height="117dp"
+                android:layout_margin="8dp"
+                android:background="@drawable/roofing"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:padding="10dp"/>
+
+            <LinearLayout
+                android:id="@+id/decorating"
+                android:layout_width="160dp"
+                android:layout_height="117dp"
+                android:layout_margin="8dp"
+                android:background="@drawable/decorating"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:padding="10dp"/>
+
+        </GridLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <!-- Bottom Navigation Bar -->
+    <LinearLayout
+        android:id="@+id/bottom_nav"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:orientation="horizontal"
+        android:background="@color/white"
+        android:padding="8dp"
+        android:gravity="center"
+        android:elevation="6dp"
+        android:layout_alignParentBottom="true"
+        android:weightSum="4">
+
+        <!-- Home Section -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageView
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/home"
+                android:contentDescription="Home"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Home"
+                android:textSize="12sp"
+                android:textColor="@color/black"/>
+        </LinearLayout>
+
+        <!-- Notifications Section -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageView
+                android:id="@+id/btnNotification"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:src="@drawable/notification"
+                android:contentDescription="Notification"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Notifications"
+                android:textSize="12sp"
+                android:textColor="@color/black"/>
+        </LinearLayout>
+
+        <!-- Profile Section -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageView
+                android:id="@+id/btnProfile"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/profile"
+                android:contentDescription="Profile"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Profile"
+                android:textSize="12sp"
+                android:textColor="@color/black"/>
+        </LinearLayout>
+
+        <!-- Chat Section -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageView
+                android:id="@+id/btnChat"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/chat"
+                android:contentDescription="Chat"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Chat"
+                android:textSize="12sp"
+                android:textColor="@color/black"/>
+        </LinearLayout>
+    </LinearLayout>
+
+</RelativeLayout>

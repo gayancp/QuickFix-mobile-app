@@ -1,0 +1,111 @@
+<resources>
+    <string name="app_name">Mr.Fix</string>
+
+    <string name="onboard1_title">Quick Booking</string>
+    <string name="onboard1_des">Quick Book professional services with just a few taps</string>
+
+    <string name="onboard2_title">Verified Expert</string>
+    <string name="onboard2_des">All our handymen are Certified &amp; Verified </string>
+
+    <string name="onboard3_title">Secure &amp; Trusted</string>
+    <string name="onboard3_des">Safe payments &amp; verified reviews for peace of minds</string>
+
+    <string name="select_language">Select Language</string>
+    <string name="skip">SKIP</string>
+    <string name="english">English</string>
+    <string name="sinhala">Sinhala</string>
+    <string name="tamil">Tamil</string>
+    <string name="btn_continue">Confirm</string>
+
+
+    <string name="location_title">Select Location</string>
+    <string name="location_sample">1234 Kandy rd, Mawanella</string>
+
+    <string name="role_title">You Are</string>
+    <string name="role_des">Please select your role for this app</string>
+    <string name="role1">Customer</string>
+    <string name="role2">Service Provider</string>
+
+    <string name="login_title">Welcome back</string>
+    <string name="login_des">Sign in to access your account</string>
+    <string name="phone_number">Enter your Phone number</string>
+    <string name="remember">Remember me</string>
+    <string name="pwd">Password</string>
+    <string name="fogot_pwd">Forget password?</string>
+    <string name="opt_login">Or login with</string>
+    <string name="new_member">New member? Register now</string>
+
+    <string name="get_started">Sign Up</string>
+    <string name="create_account">by creating a free account.</string>
+    <string name="full_name">Full name</string>
+    <string name="valid_email">Valid email</string>
+    <string name="phone_number1">Phone number</string>
+    <string name="strong_password">Strong password</string>
+    <string name="terms_conditions">By checking the box you agree to our Terms and Conditions</string>
+    <string name="already_member">Already Registered? Sign In</string>
+    <string name="next">Sign Up</string>
+    <string name="next2">Sign In</string>
+
+    <string name="enter_otp">Enter OTP</string>
+    <string name="otp_sent_to">OTP sent to +94703613334</string>
+    <string name="verify">Verify</string>
+    <string name="resend_code">Didn’t receive any code? Resend Again</string>
+    <string name="request_new_code">Request a new code in 00:30s</string>
+    <string name="back">Back</string>
+
+
+    <string name="search_hint">What service do you need?</string>
+    <string name="popular_services">Popular Services</string>
+    <string name="plumbing">Plumbing</string>
+    <string name="electrical">Electrical</string>
+    <string name="painting">Painting</string>
+    <string name="beauty">Beauty</string>
+    <string name="cleaning">Cleaning</string>
+    <string name="ac_repair">AC Repair</string>
+
+
+    <string name="booking_details">Booking Details</string>
+    <string name="enter_information">Enter Your Information</string>
+    <string name="date_time">Date and Time</string>
+    <string name="select_date_time">Select Date and Time</string>
+    <string name="calendar_icon">Calendar Icon</string>
+    <string name="select_address">Address</string>
+    <string name="select_service_address">Enter Your Address</string>
+    <string name="select_service_Location">Select Your Location</string>
+    <string name="location_icon">Location Icon</string>
+    <string name="write_details">Write Details (Optional)</string>
+    <string name="write_something">Write something about your requirements</string>
+
+
+    <string name="back_button">Back</string>
+    <string name="contact_name">Sanka Kumara</string>
+    <string name="call_button">Call</string>
+    <string name="more_options">More Options</string>
+    <string name="write_your_message">Write your message…</string>
+    <string name="attachment">Attachment</string>
+    <string name="send_message">Send</string>
+    <string name="camera">Camera</string>
+    <string name="gallery">Gallery</string>
+    <string name="location">Location</string>
+    <string name="voice_message">Voice Message</string>
+    <string name="emoji">Emoji</string>
+    <string name="sample_sent_message">Vivamus vitae tellus neque. Pellentesque</string>
+    <string name="sample_received_message">consectetur adipiscing elit.\nCurabitur enim neque.</string>
+    <string name="sample_time">8:45 AM</string>
+    <string name="sample_message_1">Lorem ipsum dolor sit amet.</string>
+    <string name="sample_message_2">consectetur adipiscing elit.\nCurabitur enim neque.</string>
+    <string name="sample_message_3">Vivamus vitae tellus neque. Pellentesque</string>
+    <string name="sample_message_4">consectetur adipiscing elit.\nIn a elit fringilla, tristesque\nmalesuada augue dignissim\nelementum.\nMauris sit amet nunc ut\nfringilla elementum.\nPraesent dapibus mi\nfeugiat tristique.</string>
+    <string name="my_profile">My Profile</string>
+    <string name="help_supports"><![CDATA[Help & Supports]]></string>
+    <string name="migara_wijesinghe">Dushan Aroshana</string>
+    <string name="_94703613334">+94112345432</string>
+    <string name="my_profile1">My Profile</string>
+    <string name="payment_methods">Payment Methods</string>
+    <string name="my_bookings">My Bookings</string>
+    <string name="welcome_back">Sign In</string>
+    <string name="chat">Sanka Kumara dissanayaka</string>
+    <string name="sanka_kumara">Sanka Kumara Dissanayaka</string>
+    <string name="quickfix">QuickFix</string>
+
+</resources>
